@@ -1,0 +1,10 @@
+D:\Ptojects\Tic_Tac_Toe Game\bin\Debug\Tic_Tac_Toe Game.exe.config
+D:\Ptojects\Tic_Tac_Toe Game\bin\Debug\Tic_Tac_Toe Game.exe
+D:\Ptojects\Tic_Tac_Toe Game\bin\Debug\Tic_Tac_Toe Game.pdb
+D:\Ptojects\Tic_Tac_Toe Game\obj\Debug\Tic_Tac_Toe Game.csproj.AssemblyReference.cache
+D:\Ptojects\Tic_Tac_Toe Game\obj\Debug\Tic_Tac_Toe_Game.Form1.resources
+D:\Ptojects\Tic_Tac_Toe Game\obj\Debug\Tic_Tac_Toe_Game.Properties.Resources.resources
+D:\Ptojects\Tic_Tac_Toe Game\obj\Debug\Tic_Tac_Toe Game.csproj.GenerateResource.cache
+D:\Ptojects\Tic_Tac_Toe Game\obj\Debug\Tic_Tac_Toe Game.csproj.CoreCompileInputs.cache
+D:\Ptojects\Tic_Tac_Toe Game\obj\Debug\Tic_Tac_Toe Game.exe
+D:\Ptojects\Tic_Tac_Toe Game\obj\Debug\Tic_Tac_Toe Game.pdb
