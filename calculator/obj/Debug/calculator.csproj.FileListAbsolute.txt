@@ -1,0 +1,10 @@
+D:\Ptojects\calculator\bin\Debug\calculator.exe.config
+D:\Ptojects\calculator\bin\Debug\calculator.exe
+D:\Ptojects\calculator\bin\Debug\calculator.pdb
+D:\Ptojects\calculator\obj\Debug\calculator.csproj.AssemblyReference.cache
+D:\Ptojects\calculator\obj\Debug\calculator.Form1.resources
+D:\Ptojects\calculator\obj\Debug\calculator.Properties.Resources.resources
+D:\Ptojects\calculator\obj\Debug\calculator.csproj.GenerateResource.cache
+D:\Ptojects\calculator\obj\Debug\calculator.csproj.CoreCompileInputs.cache
+D:\Ptojects\calculator\obj\Debug\calculator.exe
+D:\Ptojects\calculator\obj\Debug\calculator.pdb
