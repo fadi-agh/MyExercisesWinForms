@@ -1,0 +1,14 @@
+D:\Ptojects\ExamMark\obj\Debug\ExamMark.csproj.AssemblyReference.cache
+D:\Ptojects\ExamMark\obj\Debug\MyFirstWinFormsProject.frmExam.resources
+D:\Ptojects\ExamMark\obj\Debug\ExamMark.Properties.Resources.resources
+D:\Ptojects\ExamMark\obj\Debug\ExamMark.csproj.GenerateResource.cache
+D:\Ptojects\ExamMark\obj\Debug\ExamMark.csproj.CoreCompileInputs.cache
+D:\Ptojects\ExamMark\bin\Debug\ExamMark.exe.config
+D:\Ptojects\ExamMark\bin\Debug\ExamMark.exe
+D:\Ptojects\ExamMark\bin\Debug\ExamMark.pdb
+D:\Ptojects\ExamMark\obj\Debug\ExamMark.exe
+D:\Ptojects\ExamMark\obj\Debug\ExamMark.pdb
+D:\Ptojects\ExamMark\bin\Debug\ExamMark.exe.manifest
+D:\Ptojects\ExamMark\bin\Debug\ExamMark.application
+D:\Ptojects\ExamMark\obj\Debug\ExamMark.exe.manifest
+D:\Ptojects\ExamMark\obj\Debug\ExamMark.application
